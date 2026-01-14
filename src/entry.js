@@ -1,4 +1,3 @@
-// MULTIPLE ENTRY MODULES
-import hyperCube from './hyper-cube.js';
+const blobcatUrl = new URL('./meow_blobcat.png', import.meta.url);
 
-console.log(hyperCube(5));
+export default blobcatUrl;
